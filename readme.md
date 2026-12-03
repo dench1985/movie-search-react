@@ -20,9 +20,14 @@
 - `localStorage`;
 - Kinopoisk Unofficial API.
 
+## Демо
+
+[Открыть сайт](https://movie-search-react-tawny.vercel.app/)
+
 ## Запуск проекта
 
 Установите зависимости:
 
 ```bash
-npm install 
+npm install
+npm run dev
